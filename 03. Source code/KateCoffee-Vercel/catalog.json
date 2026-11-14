@@ -1,0 +1,449 @@
+{
+  "tables": [
+    {
+      "id": "A1",
+      "floor": 1,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "A2",
+      "floor": 1,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "A3",
+      "floor": 1,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "A4",
+      "floor": 1,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "A5",
+      "floor": 1,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B1",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B2",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B3",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B4",
+      "floor": 2,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B5",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B6",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "B7",
+      "floor": 2,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C1",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C2",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C3",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C4",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C5",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C6",
+      "floor": 3,
+      "seats": 4,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C7",
+      "floor": 3,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C8",
+      "floor": 3,
+      "seats": 2,
+      "type": "Bàn nhỏ",
+      "active": null
+    },
+    {
+      "id": "C9",
+      "floor": 3,
+      "seats": 8,
+      "type": "Bàn lớn",
+      "active": null
+    },
+    {
+      "id": "C10",
+      "floor": 3,
+      "seats": 8,
+      "type": "Bàn lớn",
+      "active": null
+    },
+    {
+      "id": "C11",
+      "floor": 3,
+      "seats": 8,
+      "type": "Bàn lớn",
+      "active": null
+    }
+  ],
+  "menu": [
+    {
+      "id": "N01",
+      "name": "Café Đen Đá",
+      "price": 29000,
+      "type": "Nước"
+    },
+    {
+      "id": "N02",
+      "name": "Café sữa đá",
+      "price": 32000,
+      "type": "Nước"
+    },
+    {
+      "id": "N03",
+      "name": "Bạc xỉu",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N04",
+      "name": "Café muối",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N05",
+      "name": "Americano",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N06",
+      "name": "Latte",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N07",
+      "name": "Mocha",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N08",
+      "name": "Banana Caramel Latte",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N09",
+      "name": "Latte Kyoto",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N10",
+      "name": "Ame Yuzu",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N11",
+      "name": "Espresso Tonic",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N12",
+      "name": "Orange Coffee",
+      "price": 55000,
+      "type": "Nước"
+    },
+    {
+      "id": "N13",
+      "name": "Affogato",
+      "price": 60000,
+      "type": "Nước"
+    },
+    {
+      "id": "N14",
+      "name": "Trà Tắc",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N15",
+      "name": "Trà Xoài",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N16",
+      "name": "Trà Mận Tây Bắc",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N17",
+      "name": "Trà Bưởi Hồng Yuzu",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N18",
+      "name": "Trà Olong Sữa",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N19",
+      "name": "Trà Sữa Truyền Thống",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N20",
+      "name": "Trà Quýt Hoa Nhài và Thơm",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N21",
+      "name": "Trà Hắc Mai Biển",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N22",
+      "name": "Trà Lựu Đỏ Nha Đam",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N23",
+      "name": "Trà Chanh Dây Đào",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N24",
+      "name": "Dừa Tắc",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N25",
+      "name": "Trà gừng",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N26",
+      "name": "Cacao nóng/đá",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N27",
+      "name": "Matcha Latte",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N28",
+      "name": "Matcha Sữa Dừa",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N29",
+      "name": "Café Nước Dừa",
+      "price": 45000,
+      "type": "Nước"
+    },
+    {
+      "id": "N30",
+      "name": "Sữa Chua Đá",
+      "price": 35000,
+      "type": "Nước"
+    },
+    {
+      "id": "N31",
+      "name": "Sữa Chua Xoài",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N32",
+      "name": "Sữa Chua Đào",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N33",
+      "name": "Sữa Chua Mận",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N34",
+      "name": "Sữa Chua Lựu",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N35",
+      "name": "Nước Ép Cam",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N36",
+      "name": "Nước Ép Ổi",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N37",
+      "name": "Nước Ép Thơm",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N38",
+      "name": "Nước Ép Cà Rốt",
+      "price": 40000,
+      "type": "Nước"
+    },
+    {
+      "id": "N39",
+      "name": "Trân Châu Trắng",
+      "price": 5000,
+      "type": "Nước"
+    },
+    {
+      "id": "N40",
+      "name": "Trân Châu Đen",
+      "price": 5000,
+      "type": "Nước"
+    },
+    {
+      "id": "N41",
+      "name": "Thạch Jelly Trái Cây",
+      "price": 5000,
+      "type": "Nước"
+    },
+    {
+      "id": "N42",
+      "name": "Kem cheese",
+      "price": 8000,
+      "type": "Nước"
+    },
+    {
+      "id": "B01",
+      "name": "Bánh mì phomai quả mọng",
+      "price": 50000,
+      "type": "Bánh"
+    },
+    {
+      "id": "B02",
+      "name": "Croissant hạnh nhân caramel",
+      "price": 50000,
+      "type": "Bánh"
+    },
+    {
+      "id": "B03",
+      "name": "Bánh mì nhân hạt phỉ socola",
+      "price": 50000,
+      "type": "Bánh"
+    },
+    {
+      "id": "B04",
+      "name": "Croissant Trứng Muối",
+      "price": 50000,
+      "type": "Bánh"
+    },
+    {
+      "id": "B05",
+      "name": "Bánh socola Thụy Sĩ",
+      "price": 55000,
+      "type": "Bánh"
+    }
+  ]
+}

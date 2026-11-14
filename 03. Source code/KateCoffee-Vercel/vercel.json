@@ -1,0 +1,54 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/api/booking/:action",
+      "destination": "/api/kate?__kate_route=/api/booking/:action"
+    },
+    {
+      "source": "/api/login",
+      "destination": "/api/kate?__kate_route=/api/login"
+    },
+    {
+      "source": "/api/logout",
+      "destination": "/api/kate?__kate_route=/api/logout"
+    },
+    {
+      "source": "/api/state",
+      "destination": "/api/kate?__kate_route=/api/state"
+    },
+    {
+      "source": "/api/action",
+      "destination": "/api/kate?__kate_route=/api/action"
+    },
+    {
+      "source": "/quan-ly",
+      "destination": "/api/kate?__kate_route=/quan-ly/"
+    },
+    {
+      "source": "/quan-ly/",
+      "destination": "/api/kate?__kate_route=/quan-ly/"
+    },
+    {
+      "source": "/quan-ly/:asset",
+      "destination": "/api/kate?__kate_route=/quan-ly/:asset"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
+    }
+  ]
+}

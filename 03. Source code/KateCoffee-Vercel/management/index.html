@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kate Coffee · Quản lý đặt chỗ</title>
+  <link rel="stylesheet" href="/quan-ly/style.css">
+  <script type="module" src="/quan-ly/app.js"></script>
+</head>
+<body>
+  <div id="app"><p class="loading">Đang tải Kate Coffee…</p></div>
+  <dialog id="confirmation">
+    <form method="dialog">
+      <h2 id="dialog-title"></h2><p id="dialog-text"></p>
+      <div class="actions"><button value="cancel">Hủy</button><button value="yes" class="light">Xác nhận</button></div>
+    </form>
+  </dialog>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
